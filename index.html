@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fresh Egg Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><i aria-hidden="true"></i><span>Fresh Egg Shop</span></div>
+    <div class="tools">
+      <div class="langs" role="group" aria-label="Language">
+        <button data-lang="uz" aria-pressed="false">O‘zbek</button>
+        <button data-lang="en" aria-pressed="true">English</button>
+        <button data-lang="ru" aria-pressed="false">Русский</button>
+      </div>
+      <button class="theme" id="theme" type="button" aria-label="Toggle theme">☀</button>
+      <a class="call" href="tel:+998882025252"><span data-i="call">Call</span> +998 88 202 5252</a>
+    </div>
+  </header>
+  <main>
+    <h1 data-i="title">Eggs from the farm, still fresh.</h1>
+    <p class="lead" data-i="lead">White and brown eggs, collected every morning and sold at honest prices. Come to the shop or call us to order.</p>
+    <div class="btns">
+      <a class="btn b1" href="#prices" data-i="prices">See prices</a>
+      <a class="btn b2" href="tel:+998882025252" data-i="order">Order by phone</a>
+      <a class="btn b3" href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </main>
+</div>
+<div class="strip" aria-hidden="true"><div class="eggs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+
+<section id="prices" class="pricesec"><div class="wrap">
+  <h2 data-i="ph"></h2><p class="sub" data-i="pp"></p>
+  <div class="cards">
+    <div class="card"><i class="e e1"></i><h3 data-i="n1"></h3><p class="u" data-i="u30"></p><p class="pr"></p><div class="qty"><button type="button" data-d="-">−</button><span class="q">0</span><button type="button" data-d="+">+</button></div></div>
+    <div class="card"><i class="e e2"></i><h3 data-i="n2"></h3><p class="u" data-i="u30"></p><p class="pr"></p><div class="qty"><button type="button" data-d="-">−</button><span class="q">0</span><button type="button" data-d="+">+</button></div></div>
+    <div class="card"><i class="e e3"></i><h3 data-i="n3"></h3><p class="u" data-i="u10"></p><p class="pr"></p><div class="qty"><button type="button" data-d="-">−</button><span class="q">0</span><button type="button" data-d="+">+</button></div></div>
+    <div class="card"><i class="e e4"></i><h3 data-i="n4"></h3><p class="u" data-i="u20"></p><p class="pr"></p><div class="qty"><button type="button" data-d="-">−</button><span class="q">0</span><button type="button" data-d="+">+</button></div></div>
+  </div>
+  <div class="total"><div><span data-i="tot"></span><b id="sum">0</b></div><div class="tb"><a class="btn b1" href="tel:+998882025252" data-i="cta"></a><a class="btn b3" href="https://t.me/" target="_blank" rel="noopener" data-i="tgo"></a></div></div>
+  <p class="note" data-i="note"></p>
+</div></section>
+
+<section class="about"><div class="wrap two">
+  <svg id="hen" role="img" viewBox="0 0 400 360">
+    <circle cx="200" cy="180" r="170" fill="var(--accent)" opacity=".25"/>
+    <ellipse cx="200" cy="338" rx="150" ry="12" fill="#000" opacity=".15"/>
+    <path d="M85 190q-45-30-35-90 35 30 55 75z" fill="#d4a574" stroke="#243f2b" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M160 290v34M205 290v34M160 324h-16M205 324h-16" stroke="#e08a00" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <ellipse cx="250" cy="165" rx="38" ry="55" fill="#f3ead0" stroke="#243f2b" stroke-width="5"/>
+    <ellipse cx="170" cy="215" rx="112" ry="80" fill="#f3ead0" stroke="#243f2b" stroke-width="5"/>
+    <path d="M105 210q50-52 108 0q-30 52-108 0z" fill="#d4a574" stroke="#243f2b" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="262" cy="112" r="42" fill="#f3ead0" stroke="#243f2b" stroke-width="5"/>
+    <path d="M240 80q6-30 20-14q8-28 22-8q16-14 18 16z" fill="#d9381e" stroke="#243f2b" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M299 108l34 12-34 14z" fill="#f5b61a" stroke="#243f2b" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M294 142q8 26-6 30q-12-12-6-30z" fill="#d9381e" stroke="#243f2b" stroke-width="3"/>
+    <circle cx="280" cy="104" r="5" fill="#243f2b"/>
+    <ellipse cx="300" cy="262" rx="15" ry="20" fill="#e9e2cf"/><ellipse cx="328" cy="258" rx="15" ry="20" fill="#d4a574"/><ellipse cx="354" cy="263" rx="15" ry="20" fill="#e9e2cf"/>
+    <path d="M272 270h100l-12 54h-76z" fill="#a9743f" stroke="#243f2b" stroke-width="4" stroke-linejoin="round"/>
+  </svg>
+  <div><h2 data-i="ah"></h2><p class="sub" data-i="ai"></p>
+    <dl class="pts">
+      <div><dt data-i="a1"></dt><dd data-i="a1t"></dd></div>
+      <div><dt data-i="a2"></dt><dd data-i="a2t"></dd></div>
+      <div><dt data-i="a3"></dt><dd data-i="a3t"></dd></div>
+      <div><dt data-i="a4"></dt><dd data-i="a4t"></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 data-i="rh"></h2><p data-i="rp"></p>
+  <a class="ph" href="tel:+998882025252">+998 88 202 5252</a>
+  <div class="btns"><a class="btn b2" href="tel:+998882025252" data-i="call"></a><a class="btn b3" href="https://t.me/" target="_blank" rel="noopener" data-i="wt"></a></div>
+  <p data-i="open"></p>
+</div></section>
+<footer class="foot" data-i="foot"></footer>
+
+<script src="main.js"></script>
+</body>
+</html>
